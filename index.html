@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiwio · Comprends ce que tu manges</title>
+<link rel="icon" href="/favicon.png">
+<meta name="description" content="Kiwio estime ce que tes repas t'apportent et te montre par où commencer.">
+<link rel="canonical" href="https://kiwio.vercel.app/">
+<style>
+  :root {
+    --fond: #F2F2F7; --carte: #FFFFFF; --texte: #1C1C1E;
+    --secondaire: #55555C; --vert: #5DA838; --vert-texte: #3B6D11;
+    --pale: #E9F2E2; --trait: #E3E3E8;
+  }
+  html { background: var(--fond); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: linear-gradient(180deg, var(--pale) 0, var(--fond) 260px);
+    color: var(--texte); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  .marque { font-weight: 800; font-size: 28px; letter-spacing: -.5px; margin: 0 0 28px; }
+  .marque span { color: var(--vert); }
+  h1 { font-size: 30px; line-height: 1.2; letter-spacing: -.6px; margin: 0 0 10px; }
+  .chapo { color: var(--secondaire); margin: 0 0 8px; }
+  .maj { color: var(--secondaire); font-size: 14px; margin: 0 0 28px; }
+  section { background: var(--carte); border-radius: 14px; padding: 20px; margin: 0 0 14px; }
+  h2 { font-size: 19px; line-height: 1.3; margin: 0 0 10px; }
+  h3 { font-size: 16px; margin: 16px 0 4px; }
+  p { margin: 0 0 10px; }
+  ul, ol { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 5px 0; }
+  a { color: var(--vert-texte); font-weight: 600; }
+  .etiquette {
+    display: inline-block; font-size: 12px; font-weight: 600; border-radius: 99px;
+    padding: 2px 10px; margin-bottom: 10px; background: var(--pale); color: var(--vert-texte);
+  }
+  .donnee { border-top: 1px solid var(--trait); padding-top: 12px; margin-top: 12px; }
+  .donnee:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .base { color: var(--secondaire); font-size: 14px; }
+  .sommaire li { margin: 2px 0; }
+  .note { color: var(--secondaire); font-size: 14px; margin-top: 28px; }
+  .pied a { margin-right: 14px; display: inline-block; }
+  .haut { text-align: center; padding: 24px 0 32px; }
+  .haut img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 32px rgba(59,109,17,.18); }
+  .haut h1 { margin: 20px 0 10px; }
+  .haut .chapo { max-width: 460px; margin: 0 auto 24px; }
+  .bouton { display: inline-block; background: var(--vert-texte); color: #fff; text-decoration: none; border-radius: 99px; padding: 14px 28px; }
+  .bouton:focus-visible, a:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <header class="haut">
+    <img src="/icone.png" alt="Icône de l'application Kiwio" width="112" height="112">
+    <h1>Comprends ce que tu manges</h1>
+    <p class="chapo">Kiwio estime ce que tes repas t'apportent, repère ce qui pourrait te manquer et te montre par où commencer.</p>
+    <a class="bouton" href="https://apps.apple.com/fr/app/id6775217627">Télécharger sur l'App Store</a>
+  </header>
+  <section>
+    <h2>Ce que fait Kiwio</h2>
+    <ul>
+      <li>Un bilan construit à partir de tes réponses au questionnaire.</li>
+      <li>Un journal rempli en photo, à la voix ou par recherche.</li>
+      <li>Des gestes simples pour renforcer tes apports.</li>
+    </ul>
+    <p>Kiwio est un compagnon de bien-être. Ses chiffres sont des estimations et ne remplacent pas un avis médical.</p>
+  </section>
+  <section>
+    <h2>Tes données restent à toi</h2>
+    <p>Aucune publicité, aucune revente. Tu peux exporter ou supprimer toutes tes données à tout moment depuis les Réglages de l'app.</p>
+    <p><a href="/confidentialite.html">Lire la politique de confidentialité</a></p>
+  </section>
+  <section>
+    <h2>Besoin d'aide ?</h2>
+    <p>Écris à <a href="mailto:contact@healthmap.fr">contact@healthmap.fr</a>.</p>
+  </section>
+  <p class="note pied">
+    <a href="/confidentialite.html">Politique de confidentialité</a>
+    <a href="/cgu.html">Conditions d'utilisation</a>
+    <a href="/mentions-legales.html">Mentions légales</a>
+    <a href="/suppression-compte.html">Supprimer ton compte</a>
+  </p>
+</main>
+</body>
+</html>
